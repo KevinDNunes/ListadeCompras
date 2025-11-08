@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="/global.css">
+  
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Lista de Compras</title>
+
+
+</head>
+
+<body>
+
+  <header class="topo">
+    <h1>quicklist</h1>
+  </header>
+
+  <main>
+   <div class="antes">
+    <div id="volta">
+      <span>←</span>
+        <a href="#">Voltar</a>
+    </div>
+
+    <div id="name">
+      <h2>Compras da semana</h2>
+    </div>
+
+    <div id="form">
+       <input type="text" id="itemInput" placeholder="Adicione um novo item">
+      <button type="button" id="addButton">Adicionar item</button>
+    </div>
+   </div>
+
+   <ul id="lista"></ul>
+
+
+   <ul class="list">
+    <li class="order"> 
+      <div class="left">
+      <input type="checkbox">
+      <span>Pão de forma</span>
+      </div>
+
+       <img src="./assets/icons/lixo.svg" alt="Excluir">
+    </li>
+
+    <li class="order">
+      <div class="left">
+      <input type="checkbox">
+      <span>Café preto</span>
+      </div> 
+
+       <img src="./assets/icons/lixo.svg" alt="Excluir">
+    </li>
+
+    <li class="order"> 
+      <div class="left">
+      <input class="check" type="checkbox">
+      <span>Suco de laranja</span>
+      </div>
+
+       <img src="./assets/icons/lixo.svg" alt="Excluir">
+    </li>
+
+    <li class="order">
+      <div class="left">
+      <input type="checkbox">
+      <span>Bolacha</span>
+      </div>
+
+       <img src="./assets/icons/lixo.svg" alt="Excluir">
+    </li>
+  </ul>
+
+  <div class="alerta">
+    <div class="xis">
+  <span><img src="./assets/icons/warning-circle-filled.svg" alt="Alerta de item removido"> O item foi removido da lista</span>
+  </div>
+  <div class="x">
+  <button id="fechar"><img src="./assets/icons/delete.svg" alt=""></button>
+  </div>
+  </div>
+
+   </main>
+
+   <script src="script.js"></script>
+</body>
+</html>
